@@ -41,7 +41,7 @@
 
 ### 怎么用
 
-直接拿走 [`SKILL_ZH.md`](./SKILL_ZH.md)（中文）或 [`SKILL.md`](./SKILL.md)（英文），放进你的工作流：
+直接拿走kill-gemini-speak-zh-v2.zip放进你的工作流：
 - 放进 Agent / Claude Code / Gemini 的 **Skills** 目录
 - 粘在 **System Prompt** 或自定义指令末尾，让模型交稿前先自查
 - 附在 **SillyTavern** 写卡提示词里，防止世界书和规则里混进生硬的模型腔，也别把 Gemini 的中二病传染给你的主力模型
