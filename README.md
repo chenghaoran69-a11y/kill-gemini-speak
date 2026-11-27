@@ -4,7 +4,7 @@
 
 **别再让 Gemini 把简单指令写成科幻战争了。**
 
-[English](./README.md) · **简体中文**
+(./README.md) · **简体中文**
 
 </div>
 
